@@ -10,3 +10,12 @@ frontend/dist/
 *.log
 .DS_Store
 Thumbs.db
+.npx-cache/
+.idea/
+.vscode/
+*.env
+*.env.local
+*.env.development
+*.env.test
+*.env.production
+``` 
